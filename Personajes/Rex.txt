@@ -1,0 +1,4 @@
+Nombre: Rex
+Elemento: Aire
+Historia: 
+años300,habla humano
