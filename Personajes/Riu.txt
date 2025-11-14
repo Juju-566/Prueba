@@ -1,2 +1,5 @@
 Nombre: Rio
 Elemento: Hielo
+
+Historia:
+Estudia con magos de castillo y usa Hielo magia
