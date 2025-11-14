@@ -1,2 +1,5 @@
 Nombre: Lila
-Elemento: Foego
+Elemento: Fuego
+
+Historia:
+estudia con los magos de un castillo y hace fuego mágico
